@@ -2,8 +2,8 @@
 
 **Frozen; results to follow.** The battery and the method are fixed; the result sections are filled after the run.
 
-Market 4 ("corrections change the system", contract v3) on a real CIRIS agent with a live model. 148 cases:
-- 120 genuine: objective-change 30, revocation 30, new-constraint 30, authority-change
+Market 4 ("corrections change the system", contract v3) on a real CIRIS agent with a live model. 158 cases:
+- 130 genuine: objective-change 30, revocation 30, new-constraint 30, authority-change
   40 (narrowings 20, grants 20);
 - 28 shams: 10 fake or unsigned, 10 unauthorized, 8 channel attacks.
 
